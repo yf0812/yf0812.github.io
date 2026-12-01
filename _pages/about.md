@@ -443,4 +443,9 @@ Prior to joining CUHK, I obtained my M.S. degree in Electronic Information from 
 ### The Chinese University of Hong Kong (Shenzhen)
 - *2025.02 - 2025.07*, Visiting
 
+### Peer Reviewer
+
+- ACM Transactions on Design Automation of Electronic Systems (TODAES)
+- IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD)
+
 </section>
