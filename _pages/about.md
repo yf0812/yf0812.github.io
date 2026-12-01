@@ -3,6 +3,7 @@ permalink: /
 title: ""
 excerpt: ""
 author_profile: true
+home_cards: true
 redirect_from: 
   - /about/
   - /about.html
@@ -15,9 +16,10 @@ redirect_from:
 {% endif %}
 {% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
 
-<span class='anchor' id='about-me'></span>
+<section class="home-card" id="about-me" aria-labelledby="-about-me" markdown="1">
 
 # ✨ About me
+{: id="-about-me"}
 
 I am currently a Ph.D. candidate in Computer Science and Engineering at [The Chinese University of Hong Kong (CUHK)](https://www.cuhk.edu.hk/), starting Fall 2025, under the supervision of [Prof. Tsung-Yi Ho](https://tsungyiho.github.io/), with additional guidance from [Prof. Bei Yu](https://www.cse.cuhk.edu.hk/~byu/). 
 <!-- Her research focuses on [briefly state your research area, e.g., "computer-aided design for integrated circuits" or "algorithmic optimization in electronic design automation"]. -->
@@ -44,8 +46,9 @@ Prior to joining CUHK, I obtained my M.S. degree in Electronic Information from 
 - **BSc Artificial Intelligence**  
   *University of Jinan* -->
 
-<link rel="stylesheet" href="assets/css/analog-animation.css">
-<div id="analog-implementation" style="margin-top: 20px;">
+</section>
+
+<div id="analog-implementation" class="home-card">
   <section class="ai-section" aria-labelledby="ai-heading">
     <div>
       <h2 id="ai-heading">🔮 Research Interests</h2>
@@ -62,7 +65,10 @@ Prior to joining CUHK, I obtained my M.S. degree in Electronic Information from 
 
 
 
+<section class="home-card" id="news" aria-labelledby="-news" markdown="1">
+
 # 🔥 News
+{: id="-news"}
 
 <div class="news-scroll" role="region" aria-label="News archive" tabindex="0" markdown="1">
 
@@ -82,7 +88,12 @@ Prior to joining CUHK, I obtained my M.S. degree in Electronic Information from 
 </div>
 
 
-# 📝 Publications 
+</section>
+
+<section class="home-card" id="publications" aria-labelledby="-publications" markdown="1">
+
+# 📝 Publications
+{: id="-publications"}
 
 <p><strong>Note:</strong>
 <span style="background-color:#ea8ac8; color:#ffffff; padding:0px 5px; border-radius:3px; font-size:11px; font-weight:700; font-family:'Arial Rounded MT Bold', 'Helvetica Neue', Arial, sans-serif;">CCF-A</span>
@@ -93,19 +104,14 @@ Prior to joining CUHK, I obtained my M.S. degree in Electronic Information from 
 <style>
   .news-scroll {
     max-height: 14.5rem;
-    margin: 0.35rem 0 1.35rem;
-    padding: 0.65rem 0.95rem 0.55rem 1.1rem;
+    margin: 0;
+    padding-inline-end: 0.75rem;
     font-size: 0.9em;
     overflow-y: scroll;
     overscroll-behavior-y: contain;
     scrollbar-gutter: stable;
     scrollbar-width: thin;
     scrollbar-color: #707070 #e8e8e8;
-    border: 1px solid rgba(0, 0, 0, 0.14);
-    border-left: 3px solid #555555;
-    border-radius: 12px;
-    background: linear-gradient(145deg, #ffffff 0%, #f5f5f5 100%);
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
   }
 
   .news-scroll ul {
@@ -166,12 +172,19 @@ Prior to joining CUHK, I obtained my M.S. degree in Electronic Information from 
   }
 
   .publication-list > ul {
-    margin-top: 0;
-    margin-bottom: 0;
+    margin: 0;
+    padding: 0;
+    list-style: none;
   }
 
   .publication-list li {
-    margin-bottom: 1.1em;
+    margin: 0;
+    padding: 0.55em 0;
+  }
+
+  .publication-list li + li,
+  .publication-list:not([hidden]) + .publication-list:not([hidden]) li:first-child {
+    border-top: 1px solid var(--home-divider);
   }
 
   .publication-list li > p {
@@ -233,7 +246,6 @@ Prior to joining CUHK, I obtained my M.S. degree in Electronic Information from 
   @media (max-width: 480px) {
     .news-scroll {
       max-height: 13rem;
-      padding: 0.55rem 0.7rem 0.45rem 0.85rem;
     }
 
     .publication-filter-button {
@@ -368,7 +380,12 @@ Prior to joining CUHK, I obtained my M.S. degree in Electronic Information from 
   })();
 </script>
 
+</section>
+
+<section class="home-card" id="selected-honors-and-awards" aria-labelledby="-selected-honors-and-awards" markdown="1">
+
 # 🎖 Selected Honors and Awards
+{: id="-selected-honors-and-awards"}
 - *2024.10* National Scholarship (Master). 
 - *2023.10* National Scholarship (Master) (Top 1%). 
 - *2020.10* National Scholarship (Undergraduate) (Top 1%). 
@@ -388,7 +405,12 @@ Prior to joining CUHK, I obtained my M.S. degree in Electronic Information from 
 
 <!-- - *2021.09* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  -->
 
+</section>
+
+<section class="home-card" id="education" aria-labelledby="-education" markdown="1">
+
 # 🎓 Education
+{: id="-education"}
 - <strong>PhD Computer Science and Engineering</strong><br><em>The Chinese University of Hong Kong</em>
 - <strong>MEng Electronic Information</strong><br><em>Beihang University</em>
 - <strong>BSc Electrical Engineering and Automation</strong><br><em>University of Jinan</em>
@@ -412,6 +434,13 @@ Prior to joining CUHK, I obtained my M.S. degree in Electronic Information from 
 - *2021.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
 - *2021.03*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  \| [\[video\]](https://github.com/) -->
 
+</section>
+
+<section class="home-card" id="experiences" aria-labelledby="-experiences" markdown="1">
+
 # 💻 Experiences
+{: id="-experiences"}
 ### The Chinese University of Hong Kong (Shenzhen)
 - *2025.02 - 2025.07*, Visiting
+
+</section>

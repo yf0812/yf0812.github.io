@@ -11,6 +11,10 @@
 <meta name="msapplication-config" content="images/browserconfig.xml?v=M44lzPylqQ">
 <meta name="theme-color" content="#ffffff">
 <link rel="stylesheet" href="assets/css/academicons.css"/>
+{% if page.home_cards %}
+<link rel="stylesheet" href="{{ '/assets/css/analog-animation.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/home-cards.css' | relative_url }}">
+{% endif %}
 
 <script type="text/x-mathjax-config"> MathJax.Hub.Config({ TeX: { equationNumbers: { autoNumber: "all" } } }); </script>
 <script type="text/x-mathjax-config">
